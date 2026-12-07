@@ -4,7 +4,7 @@ const { ActivityType } = require('discord.js');
 module.exports = {
 
 	// Discord
-	token: "", // Discord bot token.
+	token: process.env.DISCORD_TOKEN, // Discord bot token.
 	appID: "", // Discord bot App ID
 	testingServerID: "", // Testing Discord Server
 
@@ -14,10 +14,10 @@ module.exports = {
 	activityType: ActivityType.Playing, // Activity type
 
 	// last.fm
-	lastfmtoken: "", // last.fm token for fmmainstream command.
+	lastfmtoken: process.env.LASTFM_TOKEN, // last.fm token for fmmainstream command.
 
 	// HuggingFace and AI settings
-	hfToken: "", // HuggingFace User Access Token.
+	hfToken: process.env.HUGGINGFACE_TOKEN, // HuggingFace User Access Token.
 	AIprompt: '', // AI prompt
 	AImodel: "mistralai/Mixtral-8x7B-Instruct-v0.1", // Choose an AI model for use with the bot. Default: "mistralai/Mixtral-8x7B-Instruct-v0.1"
 
